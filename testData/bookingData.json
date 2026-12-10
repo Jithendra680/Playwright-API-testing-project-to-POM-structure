@@ -1,0 +1,30 @@
+{
+  "createBooking": {
+    "firstname": "Jim",
+    "lastname": "Brown",
+    "totalprice": 111,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2025-01-01",
+      "checkout": "2025-01-10"
+    },
+    "additionalneeds": "Breakfast"
+  },
+  "putUpdateBooking": {
+    "firstname": "Pavan",
+    "lastname": "Kumar",
+    "totalprice": 7001,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2025-02-01",
+      "checkout": "2025-02-15"
+    },
+    "additionalneeds": "Airport Shuttle"
+  },
+  "patchUpdateBooking": {
+    "firstname": "Jithendra",
+    "totalprice": 4500,
+    "additionalneeds": "Late Checkout"
+  },
+  "invalidBookingId": 999999999
+}
